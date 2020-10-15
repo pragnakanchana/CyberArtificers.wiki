@@ -9,13 +9,16 @@ In order to use hibernate and MySQL, the following dependencies were included in
 			`<!-- use the following artifactId if you don't need servlet 2.x compatibility -->`
 			`<!-- artifactId>jersey-container-servlet</artifactId -->`
 		`</dependency>`
+
 		`<dependency>`
 			`<groupId>org.glassfish.jersey.inject</groupId>`
 			`<artifactId>jersey-hk2</artifactId>`
 		`</dependency>`
+
 		`<!-- uncomment this to get JSON support <dependency> <groupId>org.glassfish.jersey.media</groupId> `
 			`<artifactId>jersey-media-json-binding</artifactId> </dependency> -->`
 		`<!-- https://mvnrepository.com/artifact/org.glassfish.jersey.media/jersey-media-json-jackson -->`
+
 		`<dependency>`
 			`<groupId>org.glassfish.jersey.media</groupId>`
 			`<artifactId>jersey-media-json-jackson</artifactId>`
@@ -28,6 +31,7 @@ In order to use hibernate and MySQL, the following dependencies were included in
 			`<artifactId>jersey-media-multipart</artifactId>`
 			`<version>2.27</version>`
 		`</dependency>`
+
 		`<dependency>`
 			`<groupId>org.glassfish.jersey.media</groupId>`
 			`<artifactId>jersey-media-json-jackson</artifactId>`
