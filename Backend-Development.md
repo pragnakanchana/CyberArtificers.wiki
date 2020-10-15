@@ -4,8 +4,7 @@ Initially, an empty maven project is created using jersey Archetype.
 
 Later a package called com.dto is created in **src/main/java** in JavaResoures followed by creating three DTO classes for Customer, Professional and Services. 
 
-In order to use hibernate and MySQL, the following dependencies were included in** pom.xml** file.
-
+In order to use hibernate and MySQL, the following dependencies were included in **pom.xml** file.
 
 `		<dependency>`
 
