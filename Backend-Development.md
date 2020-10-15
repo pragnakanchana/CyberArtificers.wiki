@@ -93,3 +93,22 @@ In order to use hibernate and MySQL, the following dependencies were included in
 
 
 Later tag **@Entity** is added to all the classes to automate the process of table creation and **@Id @GeneratedValue** are added to make one instance variables as primary key and to auto-increment it. 
+
+Next to it, mappings are added based on the relation between the tables created.
+ 
+Creating REST API has the following steps to implement.
+* Define the hibernate.cfg.xml (Hibernate Configuration file). This is where we create a JDBC connection to our MYSQL Database by writing username, password. And to establish a connection we need to specify the version of MySQL by including .cj while declaring the driver class...
+
+            `<property name = "hibernate.connection.driver_class">com.mysql.cj.jdbc.Driver</property>`
+
+Followed by creating a database name and including the connection URL in the file...
+
+            `<property name="hibernate.connection.url">jdbc:mysql://localhost:3306/cyberartificers</property>`
+
+
+
+* Define the path in index.jsp.
+* With the exact same path (included in index.jsp), create a method in Resource.java and a method in its respective DAO class is called. 
+* Create a DAO for that respective DTO class and define a method to call hibernate method.
+* In hibernate method, the query is written to access the database.
+
