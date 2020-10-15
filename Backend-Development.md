@@ -1,13 +1,19 @@
 All the business logic is written in Java and Hibernate is the object-relational mapping tool used.
+
 Initially, an empty maven project is created using jersey Archetype. 
+
 Later a package called com.dto is created in **src/main/java** in JavaResoures followed by creating three DTO classes for Customer, Professional and Services. 
+
 In order to use hibernate and MySQL, the following dependencies were included in** pom.xml** file.
 
+
 `		<dependency>`
+
 			`<groupId>org.glassfish.jersey.containers</groupId>`
 			`<artifactId>jersey-container-servlet-core</artifactId>`
 			`<!-- use the following artifactId if you don't need servlet 2.x compatibility -->`
 			`<!-- artifactId>jersey-container-servlet</artifactId -->`
+
 		`</dependency>`
 
 		`<dependency>`
