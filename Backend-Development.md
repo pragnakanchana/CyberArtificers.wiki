@@ -92,4 +92,4 @@ In order to use hibernate and MySQL, the following dependencies were included in
 		`</dependency>`
 
 
-Later tag @Entity is added to all the classes in order to create tables automatically. 
+Later tag **@Entity** is added to all the classes to automate the process of table creation and **@Id @GeneratedValue** are added to make one instance variables as primary key and to auto-increment it. 
