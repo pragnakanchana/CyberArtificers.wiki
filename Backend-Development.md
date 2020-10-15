@@ -6,7 +6,7 @@ Later a package called com.dto is created in **src/main/java** in JavaResoures f
 
 In order to use hibernate and MySQL, the following dependencies were included in **pom.xml** file.
 
-`		<dependency>`
+		`<dependency>`
 
 			`<groupId>org.glassfish.jersey.containers</groupId>`
 			`<artifactId>jersey-container-servlet-core</artifactId>`
